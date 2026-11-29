@@ -298,56 +298,7 @@
 
     /* ABOUT */
     #about { background: var(--bg2); }
-    .about-inner {
-      display: grid; grid-template-columns: 1fr 1.3fr;
-      gap: 5rem; align-items: center;
-      max-width: 1100px; margin: 0 auto;
-    }
-
-    .about-img-wrap { position: relative; }
-    .about-frame {
-      width: 100%; aspect-ratio: 3/4;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      position: relative; overflow: hidden;
-    }
-    .about-frame img {
-      width: 100%; height: 100%;
-      object-fit: cover;
-      object-position: top center;
-      display: block;
-      border-radius: 14px;
-    }
-    .about-frame::after {
-      content: '';
-      position: absolute; inset: 0;
-      background: linear-gradient(to bottom, transparent 55%, rgba(6,6,12,0.65) 100%);
-      border-radius: 14px;
-      pointer-events: none;
-    }
-    .corner { position: absolute; width: 28px; height: 28px; border-color: var(--cyan); border-style: solid; }
-    .c-tl { top: -4px; left: -4px; border-width: 2px 0 0 2px; }
-    .c-tr { top: -4px; right: -4px; border-width: 2px 2px 0 0; }
-    .c-bl { bottom: -4px; left: -4px; border-width: 0 0 2px 2px; }
-    .c-br { bottom: -4px; right: -4px; border-width: 0 2px 2px 0; }
-
-    .about-badge-float {
-      position: absolute; bottom: 24px; right: -24px;
-      background: var(--bg3);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1rem 1.3rem;
-      backdrop-filter: blur(12px);
-      box-shadow: 0 8px 32px rgba(0,0,0,0.4), 0 0 20px rgba(0,229,255,0.08);
-    }
-    .float-num {
-      font-family: 'Orbitron', monospace;
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--cyan);
-      text-shadow: var(--glow);
-    }
-    .float-lbl { font-size: 0.65rem; color: var(--muted); letter-spacing: 0.1em; text-transform: uppercase; }
+    .about-inner { max-width: 760px; margin: 0 auto; }
 
     .about-quote {
       margin: 1.8rem 0;
@@ -694,8 +645,6 @@
 
     /* RESPONSIVE */
     @media (max-width: 900px) {
-      .about-inner  { grid-template-columns: 1fr; gap: 2.5rem; }
-      .about-img-wrap { max-width: 300px; margin: 0 auto; }
       .why-inner    { grid-template-columns: 1fr; }
       .orbital-wrap { display: none; }
       .footer-inner { grid-template-columns: 1fr 1fr; }
@@ -733,7 +682,7 @@
     <li><a href="#why">System</a></li>
     <li><a href="#testimonials">Results</a></li>
   </ul>
-  <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="nav-cta">Join Now</a>
+  <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="nav-cta">Join Now</a>
   <div class="hamburger" id="hamburger" onclick="toggleNav()">
     <span></span><span></span><span></span>
   </div>
@@ -760,7 +709,7 @@
 
     <div class="hero-btns">
       <a href="#services" class="btn-primary">Explore Services ›</a>
-      <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="btn-ghost">DM to Join</a>
+      <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="btn-ghost">DM to Join</a>
     </div>
 
     <div class="hero-stats">
@@ -808,21 +757,7 @@
 <section id="about">
   <div class="about-inner">
 
-    <div class="about-img-wrap reveal">
-      <div class="about-frame">
-        <img src="public/fidel.jpg" alt="Fidel — Founder of Aurex Global" />
-        <div class="corner c-tl"></div>
-        <div class="corner c-tr"></div>
-        <div class="corner c-bl"></div>
-        <div class="corner c-br"></div>
-      </div>
-      <div class="about-badge-float">
-        <div class="float-num">500+</div>
-        <div class="float-lbl">Traders Mentored</div>
-      </div>
-    </div>
-
-    <div class="reveal d2">
+    <div class="reveal">
       <div class="section-tag">The Foundation</div>
       <h2 class="section-title">THE MIND BEHIND<br>THE <span class="accent">MARKET</span></h2>
 
@@ -875,7 +810,7 @@
         <li>Clean, precise trade setups</li>
         <li>Consistent daily market guidance</li>
       </ul>
-      <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="s-btn">Get Access →</a>
+      <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="s-btn">Get Access →</a>
     </div>
 
     <!-- Mentorship -->
@@ -889,7 +824,7 @@
         <li>Live trading sessions + breakdowns</li>
         <li>Private community access</li>
       </ul>
-      <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="s-btn">Enroll Now →</a>
+      <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="s-btn">Enroll Now →</a>
     </div>
 
     <!-- Account Management -->
@@ -907,7 +842,7 @@
         <li>Weekly performance updates</li>
         <li>You keep the majority — always</li>
       </ul>
-      <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="s-btn">Enquire Now →</a>
+      <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="s-btn">Enquire Now →</a>
     </div>
 
     <!-- Challenge Pass -->
@@ -920,7 +855,7 @@
         <li>Structured, rule-based trade execution</li>
         <li>Consistency-focused — built to pass</li>
       </ul>
-      <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="s-btn">Get Funded →</a>
+      <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="s-btn">Get Funded →</a>
       <div class="s-limit"><svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:inline-block;vertical-align:middle;margin-right:4px"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>Limited — 10 Slots Only</div>
     </div>
 
@@ -935,7 +870,7 @@
         <li>Target: up to 5× growth potential</li>
         <li>Market-dependent. Not guaranteed.</li>
       </ul>
-      <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="s-btn">Join Pool →</a>
+      <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="s-btn">Join Pool →</a>
     </div>
 
   </div>
@@ -1078,7 +1013,7 @@
       Don't trade another week without a system behind you.
     </p>
     <div class="join-btns reveal d3">
-      <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="btn-primary">Chat on WhatsApp →</a>
+      <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="btn-primary">Chat on WhatsApp →</a>
       
     </div>
     <p class="join-disclaimer reveal d4">*Past performance does not guarantee future results. Trading involves substantial risk of loss.</p>
@@ -1106,7 +1041,7 @@
     <div>
       <div class="footer-h">Connect</div>
       <div class="f-socials">
-        <a href="https://wa.me/254117351155" target="_blank" rel="noopener" class="soc-link"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.508 5.837L.057 23.175a.75.75 0 0 0 .918.919l5.379-1.453A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.007-1.371l-.36-.214-3.724 1.006 1.01-3.668-.234-.376A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg> WhatsApp +254 117 351 155</a>
+        <a href="https://wa.me/254782055119" target="_blank" rel="noopener" class="soc-link"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.508 5.837L.057 23.175a.75.75 0 0 0 .918.919l5.379-1.453A11.95 11.95 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 0 1-5.007-1.371l-.36-.214-3.724 1.006 1.01-3.668-.234-.376A9.818 9.818 0 0 1 2.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg> WhatsApp +254 782 055 119</a>
        
         <a href="https://tiktok.com/@fidel_aurex" target="_blank" rel="noopener" class="soc-link"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.16 8.16 0 0 0 4.77 1.52V6.76a4.85 4.85 0 0 1-1-.07z"/></svg> AurexGlobal</a>
       </div>
